@@ -9,6 +9,39 @@ void main(){
   print ("${names[2]} age is ${ages[2]}");
   print ("${names[3]} age is ${ages[3]}");
 
+
+  // List property
+
+  List students = ["Asif", "Korim", "Rohima"];
+
+  students.add("John");
+  print(students);
+
+  students.addAll(["Koima","Jafor","Lamia"]);
+  print(students);
+  print(students.length);
+
+  students.remove("Lamia");
+  print(students);
+  print(students.first);
+  print(students.last);
+  print(students.isEmpty);
+  print(students.isNotEmpty);
+  print(students.reversed);
+  print(students.elementAt(0));
+  print(students);
+
+  print(students.removeAt(2));
+  print(students);
+
+
+
+  List ab = [2,4,5,5];
+  List bc = [7,8,9,10];
+
+  ab.addAll(bc);
+  print(ab);
+
 // Fixed List
 
   List getfix = List.filled(4,0, growable:true);
@@ -29,7 +62,7 @@ void main(){
 
   print(year);
 
- // addAll function  on list
+ // addAll Method  on list
   List itemName = [];
   itemName.add("rohan");
   itemName.add("rakib");
